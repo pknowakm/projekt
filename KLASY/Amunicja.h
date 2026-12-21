@@ -23,4 +23,4 @@ public:
         bufor <<"AMUNICJA;"<< id << ";" << nazwa << ";" << cena << ";" << ilosc << ";" << kaliber << ";" << iloscSztuk;
         return bufor.str();
     }   
-
+};
