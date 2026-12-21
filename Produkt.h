@@ -14,8 +14,8 @@ public:
         : id(id), nazwa(nazwa), cena(cena), ilosc(ilosc) {}
     virtual ~Produkt() {}
 
-    virtual string describe() const = 0;
-    virtual string toFileLine() const = 0;
+    virtual string opis() const = 0;
+    virtual string doPliku() const = 0;
     virtual int wymaganyWiek() const = 0;
     virtual bool czyWymagaPozwolenia() const = 0;
 
